@@ -65,6 +65,10 @@ SQL_ADMIN_USER=
 SQL_ADMIN_PASSWORD=
 ```
 
+** gmail for main admin is master.124@gmail.com 
+password is MASTER123**
+
+
 Configure Firebase using `firebase-applet-config.json` for your own Firebase project and enable the authentication providers you intend to use. Set `ADMIN_EMAIL` to the intended administrator's email. The database settings are optional; the example configuration describes an in-memory fallback.
 
 **Keep API keys, passwords and private credentials out of Git.** Do not commit your `.env` file. Set the correct `APP_URL` for your deployment.
