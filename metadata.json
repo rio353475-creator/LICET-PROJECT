@@ -1,0 +1,6 @@
+{
+  "name": "LICET PYQ Vault",
+  "description": "AI-powered study companion for LICET students with previous-year question papers, repeated-question analysis, syllabus explorer, study tracking, attendance, and exam planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

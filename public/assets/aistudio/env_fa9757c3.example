@@ -1,0 +1,16 @@
+# Copy to .env (or set these in your host's dashboard). Never commit real keys.
+PORT=3000
+# Admin account created on first start (only if no admin exists yet)
+ADMIN_USER=admin
+ADMIN_PASSWORD=change-me-now
+# AI helper. Without a key the site still works and answers with the repeated-question list.
+ANTHROPIC_API_KEY=
+ANTHROPIC_MODEL=claude-haiku-5-5
+# Set to 1 when the site is served over HTTPS (secure cookies)
+COOKIE_SECURE=0
+# Shown on the Settings > Contact panel
+CONTACT_TEAM=
+CONTACT_EMAIL=
+CONTACT_PHONE=
+# Optional: load sample papers and students for a trial run (0 by default)
+SEED_DEMO=0
